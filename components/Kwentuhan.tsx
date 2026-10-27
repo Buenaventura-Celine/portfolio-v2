@@ -56,7 +56,7 @@ export default function Kwentuhan({ posts }: { posts: PostMeta[] }) {
             <Link
               key={p.slug}
               href={`/blog/${p.slug}`}
-              className="flex gap-[26px] items-center py-[22px] px-[10px] border-b border-line-2 rounded-[12px] transition-all duration-[180ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] translate-x-0 hover:bg-sky hover:pl-[28px] hover:translate-x-[2px] no-underline text-ink"
+              className="group flex gap-[26px] items-center py-[22px] px-[10px] border-b border-line-2 rounded-[12px] transition-all duration-[180ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] translate-x-0 hover:bg-sky hover:pl-[28px] hover:translate-x-[2px] no-underline text-ink"
             >
               {/* Left content */}
               <div className="flex-1 min-w-0">
@@ -71,13 +71,9 @@ export default function Kwentuhan({ posts }: { posts: PostMeta[] }) {
                   </span>
                 </div>
                 {/* Title */}
-                <div className="text-[19px] font-bold tracking-[-0.01em] mb-[3px]">
+                <div className="text-[16px] font-medium tracking-[-0.005em] text-accent-deep underline decoration-transparent decoration-1 underline-offset-[3px] transition-colors duration-[180ms] group-hover:decoration-accent-deep">
                   {p.title}
                 </div>
-                {/* Description */}
-                <p className="text-[14px] text-muted m-0 text-pretty">
-                  {p.description}
-                </p>
               </div>
 
               {/* Arrow */}
