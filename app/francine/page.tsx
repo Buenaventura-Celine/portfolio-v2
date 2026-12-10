@@ -44,7 +44,7 @@ export default function FrancinePage() {
           A letter · for Francine
         </div>
         <h1 className="text-[clamp(36px,7vw,68px)] leading-[1.06] font-bold tracking-[-0.03em] m-0">
-          To my least favorite QA,{" "}
+          To my least favorite QA, my favorite person, mah zabi, {" "}
           <span className="line-through decoration-[2px] text-accent">
             Francine
           </span>{" "}
@@ -73,7 +73,7 @@ export default function FrancinePage() {
       {/* Closing */}
       <section className="max-w-[680px] mx-auto">
         <p className="text-[17.5px] leading-[1.75] text-ink font-medium m-0">
-          Ayun lang, Francine. Di ako kakanan sa left. Salamat sa playlist and sa treats.{" "}
+          Ayun lang, Francine. Di ako kakanan sa left. Salamat sa playlist and sa treats. Ako mahal kita {" "}
           <span className="text-accent">♥</span>
         </p>
       </section>
